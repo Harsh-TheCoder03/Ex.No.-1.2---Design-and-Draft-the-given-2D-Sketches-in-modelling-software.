@@ -37,7 +37,8 @@
 
  ## OUTPUT
 
- <img width="1216" height="676" alt="image" src="https://github.com/user-attachments/assets/9c580ef8-5cad-4647-afba-f3a8027c1e1f" />
+ <img width="895" height="636" alt="image" src="https://github.com/user-attachments/assets/53812e88-692f-4ffe-bc7f-3025c7509b4a" />
+
 
  
  ## RESULT
